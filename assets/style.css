@@ -46,7 +46,7 @@ pre {
 }
 
 img {
-  max-width: 50vw;
+  width: 50vw;
   display: block;
   margin-left: auto;
   margin-right: auto;
@@ -111,3 +111,7 @@ blockquote::before, blockquote::after {
 }
 blockquote::before { content: "\201C"; }
 blockquote::after  { content: "\201D"; }
+
+.title {
+    font-size: 2.5em;
+}
